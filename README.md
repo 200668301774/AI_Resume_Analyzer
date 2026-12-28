@@ -1,30 +1,38 @@
 # AI Resume Analyzer
 
-A Python-based Resume Analyzer built with Streamlit.
+An interactive web application built with Python and Streamlit to analyze resumes against job descriptions.
+
+## Version
+2.0
 
 ## Features
-- Upload PDF and DOCX resumes
-- Analyze skills against job descriptions
-- Identify matching and missing skills
-- Calculate skill match percentage
-- Generate PDF analysis reports
+
+- Upload resumes in PDF and DOCX formats.
+- Analyze resumes against job descriptions.
+- Calculate Skill Match Score.
+- Calculate Resume Quality Score.
+- Identify Matched Skills.
+- Identify Skills to Improve.
+- Review resume sections:
+  - Contact Information
+  - Education
+  - Experience
+  - Skills
+  - Projects
+- Provide Career Suggestions.
+- Generate downloadable PDF analysis reports.
 
 ## Technologies Used
+
 - Python
 - Streamlit
 - PyPDF
-- Python-docx
+- python-docx
 - ReportLab
 
 ## Installation
 
 Install the required packages:
 
-pip install -r requirements.txt
-
-## Run the Application
-
-streamlit run app.py
-
-## Note
-This project uses keyword-based skill matching.
+```bash
+python -m pip install -r requirements.txt
